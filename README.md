@@ -189,7 +189,7 @@ The main training settings are:
 | Warmup epochs | 50 |
 | Final learning rate | `1e-5` |
 | Learning-rate schedule | Linear warmup + cosine annealing |
-| Repeated-run seeds | 100-109 |
+| Repeated-run seeds | 100--109 |
 
 For each run, the checkpoint with the best validation performance is selected. The test set is kept completely held out from both hyperparameter tuning and model selection, serving only for final evaluation.
 
@@ -227,7 +227,7 @@ For KIMORE and EHE, exercise-specific exclusions are likewise applied when a sub
 
 ## Repeated-Run Evaluation
 
-For final performance evaluation, each method is independently trained **ten times** using random seeds **100--109**.
+For final performance evaluation, each method is independently trained **ten times** using random seeds **100-109**.
 
 For each exercise, results are reported as mean ± standard deviation over the ten runs.
 
@@ -239,7 +239,7 @@ For overall performance, each metric is first averaged across exercise categorie
 
 Representative interpretability results reported in the manuscript are shown below.
 
-### Expert-performed squatting sample
+### Expert-performed Squatting Sample
 
 <p align="center">
   <img src="results/figure_1.png" width="95%">
